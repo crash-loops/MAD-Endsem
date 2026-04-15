@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/enter_attendance"
+        android:title="Attendance"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/enter_marks"
+        android:title="Marks"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/calculate_cgpa"
+        android:title="Calc CGPA"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/show_topper"
+        android:title="Show Topper"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/display_student"
+        android:title="Display Student"
+        app:showAsAction="never" />
+</menu>
